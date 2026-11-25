@@ -12,11 +12,11 @@ public class AppService
         _repo = repo;
     }
 
-    public async Task<DailyPlan> GetOrCreatePlan(Guid userId, DateTimeOffset date)
-    {
-        var plan = await _repo.GetPlan(userId, date) ?? await _repo.AddPlan(userId, date);
-        return plan;
-    }
+    public async Task<DailyPlan?> GetPlan(Guid userId, DateTimeOffset date)
+        => await _repo.GetPlan(userId, date);
+
+    public async Task<DailyPlan> CreatePlan(Guid userId, DateTimeOffset date)
+        => await _repo.AddPlan(userId, date);
 
     public async Task<DailyPlan> AddTask(Guid planId, TimeOnly startTime, TimeOnly endTime, string body, string title)
     {

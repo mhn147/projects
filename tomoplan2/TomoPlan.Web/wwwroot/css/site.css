@@ -17,6 +17,11 @@ header {
   flex-shrink: 0;
 }
 
+#navbar-brand {
+  font-family: "Betania Patmos GDL", cursive;
+  font-weight: 600;
+}
+
 main {
   flex: 1;
   min-height: 0;

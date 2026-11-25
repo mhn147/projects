@@ -36,7 +36,7 @@ namespace TomoPlan.Web.Controllers
         
 
         [HttpPost("/auth/signout")]
-        public async Task<IActionResult> Logout(string email, string password)
+        public async Task<IActionResult> Logout()
         {
             await _authService.Logout(HttpContext);
             return RedirectToAction("Index", "Home");

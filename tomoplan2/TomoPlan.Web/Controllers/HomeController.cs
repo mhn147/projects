@@ -9,21 +9,18 @@ using TomoPlan.Web.ViewModels;
 namespace TomoPlan.Web.Controllers;
 
 [Authorize]
-public class HomeController : Controller
+public class HomeController(AppService appService) : Controller
 {
-    private readonly AppService _appService;
-
-    public HomeController(AppService appService)
-    {
-        _appService = appService;
-    }
+    private readonly AppService _appService = appService;
 
     public async Task<IActionResult> Index(DateTimeOffset? date)
     {
         date ??= DateTimeOffset.UtcNow;
 
         var userId = Guid.Parse(HttpContext.User.FindFirst(ClaimTypes.NameIdentifier)?.Value!);
-        var plan = await _appService.GetOrCreatePlan(userId, date.Value);
+
+        var plan = await _appService.GetPlan(userId, date.Value);
+        plan ??= await _appService.CreatePlan(userId, date.Value);
 
         return View(plan);
     }
