@@ -1,8 +1,5 @@
 ﻿using MySqlConnector;
 using System.Data;
-using System.Reflection.PortableExecutable;
-using System.Security.Cryptography;
-using System.Text;
 using TomoPlan.Core.Data.Entities;
 
 namespace TomoPlan.Core.Data;
@@ -111,7 +108,7 @@ public class AppRepository
 
         await using var cmd = new MySqlCommand(query, _dbConnection);
         cmd.Parameters.AddWithValue("@UserId", userId.ToString());
-        cmd.Parameters.AddWithValue("@Date", date.ToString("O"));
+        cmd.Parameters.AddWithValue("@Date", date.Date.ToString("O"));
 
         using var reader = await cmd.ExecuteReaderAsync();
 

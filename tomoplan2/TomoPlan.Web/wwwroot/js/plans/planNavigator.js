@@ -1,6 +1,6 @@
 function shouldDisplayTomorrow() {
   const params = new URLSearchParams(location.search);
-  if (!params.has("date")) {
+  if (params.has("date")) {
     return false;
   }
 

@@ -1,5 +1,4 @@
-﻿using MySqlConnector;
-using TomoPlan.Core.Data;
+﻿using TomoPlan.Core.Data;
 using TomoPlan.Core.Data.Entities;
 
 namespace TomoPlan.Core.Core;

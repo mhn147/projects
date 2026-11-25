@@ -3,7 +3,6 @@ using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 using System.Security.Claims;
 using TomoPlan.Core.Core;
-using TomoPlan.Core.Data;
 using TomoPlan.Web.Models;
 using TomoPlan.Web.ViewModels;
 
