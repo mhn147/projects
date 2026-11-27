@@ -8,9 +8,9 @@ function shouldDisplayTomorrow() {
 }
 
 function goToTomorrow() {
-  const dateObj = new Date(planDate);
+  const dateObj = new Date();
   dateObj.setUTCDate(dateObj.getUTCDate() + 1);
-  window.location.href = `/?date=${dateObj.toISOString().slice(0, 10)}`;
+  window.location.href = `/?date=${dateObj.toISOString()}`;
 }
 
 function getDateLabel() {
