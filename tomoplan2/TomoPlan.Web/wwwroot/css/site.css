@@ -91,14 +91,14 @@ main {
   left: 56px;
   right: 0;
   height: 56px;
-  border-top: 1px solid var(--border-color);
-  border-right: 1px solid var(--border-color);
-  border-left: 1px solid var(--border-color);
+  border-top: 1px solid var(--bs-border-color);
+  border-right: 1px solid var(--bs-border-color);
+  border-left: 1px solid var(--bs-border-color);
   cursor: pointer;
 }
 
 #hour-row-24 {
-  border-bottom: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--bs-border-color);
 }
 
 .hour-label {
@@ -107,8 +107,8 @@ main {
   width: 50px;
   font-size: 11px;
   font-family: var(--font-mono);
-  color: var(--text-muted);
-  background: var(--bg-surface);
+  color: var(--bs-body-color);
+  background: var(--bs-body-bg);
   padding: 0 8px;
   text-align: right;
 }
