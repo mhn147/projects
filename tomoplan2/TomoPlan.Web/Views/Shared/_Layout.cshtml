@@ -27,20 +27,15 @@
     <header> 
         <nav class="navbar navbar-expand-lg navbar-light border-bottom">
             <div class="container">   
-                <a id="navbar-brand" class="navbar-brand" asp-area="" asp-controller="Home"
-                   asp-action="Index">TomoPlan</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                        data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent" aria-expanded="false"
-                        aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-end">
-                    @* <partial name="_ThemeToggle" />  *@
+                <div class="d-flex justify-content-between">
+                    <a id="navbar-brand" class="navbar-brand" asp-area="" asp-controller="Home"
+                       asp-action="Index">TomoPlan</a>
+                </div>
+                <div class="d-flex align-items-center gap-2 ms-auto order-md-2">
                     <button id="theme-toggle" type="button" class="btn btn-sm" aria-label="Toggle theme">
                         <i class="bi bi-sun-fill" id="icon-sun" style="display: none"></i>
                         <i class="bi bi-moon-stars-fill" id="icon-moon" style="display: none"></i>
                     </button>
-
                     <partial name="_LoginPartial"/>
                 </div>
             </div>
